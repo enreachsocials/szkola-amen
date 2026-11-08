@@ -526,13 +526,13 @@ export const htmlContent = `
             <div class="parish-block__name">Parafia Chrystusa Króla · Szczepin</div>
             <div class="parish-block__addr">ul. Młodych Techników 17</div>
           </div>
-          <div class="class-row"><span class="class-row__day">PN</span><span class="class-row__name">Użytkowy</span><span class="badge" style="background:var(--black);color:var(--white);">S1</span><span class="class-row__time">20:20</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
-          <div class="class-row"><span class="class-row__day">WT</span><span class="class-row__name">Salsa Rueda</span><span class="badge">P0</span><span class="class-row__time">17:00</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
-          <div class="class-row"><span class="class-row__day">WT</span><span class="class-row__name">Bachata</span><span class="badge" style="background:var(--black);color:var(--white);">P3</span><span class="class-row__time">18:10</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
-          <div class="class-row"><span class="class-row__day">WT</span><span class="class-row__name">Użytkowy</span><span class="badge">P0</span><span class="class-row__time">19:20</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
-          <div class="class-row"><span class="class-row__day">WT</span><span class="class-row__name">Walc angielski i wiedeński</span><span class="badge">P0</span><span class="class-row__time">20:30</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
-          <div class="class-row"><span class="class-row__day">ŚR</span><span class="class-row__name">Latino Solo</span><span class="badge">P0</span><span class="class-row__time">20:30</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
-          <div class="class-row"><span class="class-row__day">CZW</span><span class="class-row__name">Step Dance</span><span class="badge">P0</span><span class="class-row__time">21:00</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">PN</span><span class="class-row__name">Taniec użytkowy</span><span class="badge" style="background:var(--black);color:var(--white);">S1</span><span class="class-row__time">20:20</span><span class="status-pill mozna">MOŻNA DOŁĄCZYĆ</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">WT</span><span class="class-row__name">Salsa Rueda</span><span class="badge">P0</span><span class="class-row__time">17:00</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">WT</span><span class="class-row__name">Bachata</span><span class="badge" style="background:var(--black);color:var(--white);">P3</span><span class="class-row__time">18:10</span><span class="status-pill mozna">MOŻNA DOŁĄCZYĆ</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">WT</span><span class="class-row__name">Taniec użytkowy</span><span class="badge">P0</span><span class="class-row__time">19:20</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">WT</span><span class="class-row__name">Walc angielski i wiedeński</span><span class="badge">P0</span><span class="class-row__time">20:30</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">ŚR</span><span class="class-row__name">Latino Solo</span><span class="badge">P0</span><span class="class-row__time">20:30</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">CZW</span><span class="class-row__name">Step Dance</span><span class="badge">P0</span><span class="class-row__time">21:00</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
         </div>
 
         <!-- 2. NMP Bolesnej (Różanka) -->
@@ -541,7 +541,7 @@ export const htmlContent = `
             <div class="parish-block__name">Parafia NMP Bolesnej · Różanka</div>
             <div class="parish-block__addr">ul. Bałkańska 4</div>
           </div>
-          <div class="class-row"><span class="class-row__day">CZW</span><span class="class-row__name">Użytkowy</span><span class="badge">P0</span><span class="class-row__time">19:00</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">CZW</span><span class="class-row__name">Taniec użytkowy</span><span class="badge">P0</span><span class="class-row__time">19:00</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
         </div>
 
         <!-- 3. NMP Bolesnej (Strachocin) -->
@@ -550,8 +550,8 @@ export const htmlContent = `
             <div class="parish-block__name">Parafia NMP Bolesnej · Strachocin</div>
             <div class="parish-block__addr">ul. Tatarakowa 1</div>
           </div>
-          <div class="class-row"><span class="class-row__day">ŚR</span><span class="class-row__name">Użytkowy</span><span class="badge">P0</span><span class="class-row__time">19:00</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
-          <div class="class-row"><span class="class-row__day">ŚR</span><span class="class-row__name">Użytkowy</span><span class="badge" style="background:var(--black);color:var(--white);">P3</span><span class="class-row__time">20:15</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">ŚR</span><span class="class-row__name">Taniec użytkowy</span><span class="badge">P0</span><span class="class-row__time">19:00</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">ŚR</span><span class="class-row__name">Taniec użytkowy</span><span class="badge" style="background:var(--black);color:var(--white);">P3</span><span class="class-row__time">20:15</span><span class="status-pill mozna">MOŻNA DOŁĄCZYĆ</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
         </div>
 
         <!-- 4. NMP Matki Miłosierdzia (Kowale) -->
@@ -560,7 +560,7 @@ export const htmlContent = `
             <div class="parish-block__name">Parafia NMP Matki Miłosierdzia · Kowale</div>
             <div class="parish-block__addr">ul. Brücknera 20</div>
           </div>
-          <div class="class-row"><span class="class-row__day">WT</span><span class="class-row__name">Użytkowy</span><span class="badge">P0</span><span class="class-row__time">19:00</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">WT</span><span class="class-row__name">Taniec użytkowy</span><span class="badge">P0</span><span class="class-row__time">19:00</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
         </div>
 
         <!-- 5. NMP na Piasku (Ostrów Tumski) -->
@@ -569,7 +569,7 @@ export const htmlContent = `
             <div class="parish-block__name">Parafia NMP na Piasku · Ostrów Tumski</div>
             <div class="parish-block__addr">ul. Katedralna 4</div>
           </div>
-          <div class="class-row"><span class="class-row__day">WT</span><span class="class-row__name">Użytkowy</span><span class="badge">P0</span><span class="class-row__time">19:00</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">WT</span><span class="class-row__name">Taniec użytkowy</span><span class="badge">P0</span><span class="class-row__time">19:00</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
         </div>
 
         <!-- 6. Opieki św. Józefa (Ołbin) -->
@@ -578,7 +578,7 @@ export const htmlContent = `
             <div class="parish-block__name">Parafia Opieki św. Józefa · Ołbin</div>
             <div class="parish-block__addr">ul. Ołbińska 1</div>
           </div>
-          <div class="class-row"><span class="class-row__day">CZW</span><span class="class-row__name">Użytkowy</span><span class="badge">P0</span><span class="class-row__time">20:30</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">CZW</span><span class="class-row__name">Taniec użytkowy</span><span class="badge">P0</span><span class="class-row__time">20:30</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
         </div>
 
         <!-- 7. św. Alberta Wielkiego (Sołtysowice) -->
@@ -587,7 +587,7 @@ export const htmlContent = `
             <div class="parish-block__name">Parafia św. Alberta Wielkiego · Sołtysowice</div>
             <div class="parish-block__addr">ul. Redycka 10</div>
           </div>
-          <div class="class-row"><span class="class-row__day">PN</span><span class="class-row__name">Użytkowy</span><span class="badge">P0</span><span class="class-row__time">20:00</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">PN</span><span class="class-row__name">Taniec użytkowy</span><span class="badge">P0</span><span class="class-row__time">20:00</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
         </div>
 
         <!-- 8. św. Anny (Oporów) -->
@@ -596,7 +596,7 @@ export const htmlContent = `
             <div class="parish-block__name">Parafia św. Anny · Oporów</div>
             <div class="parish-block__addr">ul. Sobótki 42</div>
           </div>
-          <div class="class-row"><span class="class-row__day">PN</span><span class="class-row__name">Użytkowy</span><span class="badge">P0</span><span class="class-row__time">19:30</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">PN</span><span class="class-row__name">Taniec użytkowy</span><span class="badge">P0</span><span class="class-row__time">19:30</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
         </div>
 
         <!-- 9. św. Anny (Pracze Odrzańskie) -->
@@ -605,7 +605,7 @@ export const htmlContent = `
             <div class="parish-block__name">Parafia św. Anny · Pracze Odrzańskie</div>
             <div class="parish-block__addr">ul. Brodzka 163</div>
           </div>
-          <div class="class-row"><span class="class-row__day">PN</span><span class="class-row__name">Użytkowy</span><span class="badge">P0</span><span class="class-row__time">18:10</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">PN</span><span class="class-row__name">Taniec użytkowy</span><span class="badge">P0</span><span class="class-row__time">18:10</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
         </div>
 
         <!-- 10. św. Antoniego (Karłowice) -->
@@ -614,13 +614,13 @@ export const htmlContent = `
             <div class="parish-block__name">Parafia św. Antoniego · Karłowice</div>
             <div class="parish-block__addr">al. Kasprowicza 26</div>
           </div>
-          <div class="class-row"><span class="class-row__day">PN</span><span class="class-row__name">Latino Solo</span><span class="badge">P0/P1</span><span class="class-row__time">19:15</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
-          <div class="class-row"><span class="class-row__day">PN</span><span class="class-row__name">Latino Solo</span><span class="badge" style="background:var(--black);color:var(--white);">P2</span><span class="class-row__time">20:30</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
-          <div class="class-row"><span class="class-row__day">ŚR</span><span class="class-row__name">Bachata intensywna</span><span class="badge">P0</span><span class="class-row__time">18:00–20:00</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
-          <div class="class-row"><span class="class-row__day">ŚR</span><span class="class-row__name">Użytkowy</span><span class="badge" style="background:var(--black);color:var(--white);">P3</span><span class="class-row__time">19:10</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
-          <div class="class-row"><span class="class-row__day">ŚR</span><span class="class-row__name">Użytkowy</span><span class="badge" style="background:var(--black);color:var(--white);">P3</span><span class="class-row__time">20:15</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
-          <div class="class-row"><span class="class-row__day">CZW</span><span class="class-row__name">Użytkowy</span><span class="badge">P0</span><span class="class-row__time">20:20</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
-          <div class="class-row"><span class="class-row__day">CZW</span><span class="class-row__name">Użytkowy</span><span class="badge" style="background:var(--black);color:var(--white);">P1</span><span class="class-row__time">19:10</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">PN</span><span class="class-row__name">Latino Solo</span><span class="badge">P0/P1</span><span class="class-row__time">19:15</span><span class="status-pill mozna">MOŻNA DOŁĄCZYĆ</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">PN</span><span class="class-row__name">Latino Solo</span><span class="badge" style="background:var(--black);color:var(--white);">P2</span><span class="class-row__time">20:30</span><span class="status-pill mozna">MOŻNA DOŁĄCZYĆ</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">ŚR</span><span class="class-row__name">Bachata intensywna</span><span class="badge">P0</span><span class="class-row__time">18:00–20:00</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">ŚR</span><span class="class-row__name">Taniec użytkowy</span><span class="badge" style="background:var(--black);color:var(--white);">P3</span><span class="class-row__time">19:10</span><span class="status-pill mozna">MOŻNA DOŁĄCZYĆ</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">ŚR</span><span class="class-row__name">Taniec użytkowy</span><span class="badge" style="background:var(--black);color:var(--white);">P3</span><span class="class-row__time">20:15</span><span class="status-pill mozna">MOŻNA DOŁĄCZYĆ</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">CZW</span><span class="class-row__name">Taniec użytkowy</span><span class="badge">P0</span><span class="class-row__time">20:20</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">CZW</span><span class="class-row__name">Taniec użytkowy</span><span class="badge" style="background:var(--black);color:var(--white);">P1</span><span class="class-row__time">19:10</span><span class="status-pill mozna">MOŻNA DOŁĄCZYĆ</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
         </div>
 
         <!-- 11. św. Augustyna (Krzyki) -->
@@ -629,7 +629,7 @@ export const htmlContent = `
             <div class="parish-block__name">Parafia św. Augustyna · Krzyki</div>
             <div class="parish-block__addr">ul. Sudecka 90</div>
           </div>
-          <div class="class-row"><span class="class-row__day">ŚR</span><span class="class-row__name">Użytkowy</span><span class="badge">P0</span><span class="class-row__time">20:15</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">ŚR</span><span class="class-row__name">Taniec użytkowy</span><span class="badge">P0</span><span class="class-row__time">20:15</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
         </div>
 
         <!-- 12. św. Bonifacego (Nadodrze) -->
@@ -638,7 +638,7 @@ export const htmlContent = `
             <div class="parish-block__name">Parafia św. Bonifacego · Nadodrze</div>
             <div class="parish-block__addr">pl. Staszica 4</div>
           </div>
-          <div class="class-row"><span class="class-row__day">CZW</span><span class="class-row__name">Użytkowy</span><span class="badge">P0</span><span class="class-row__time">19:00</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">CZW</span><span class="class-row__name">Taniec użytkowy</span><span class="badge">P0</span><span class="class-row__time">19:00</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
         </div>
 
         <!-- 13. św. Ojca Pio (Partynice) -->
@@ -647,7 +647,7 @@ export const htmlContent = `
             <div class="parish-block__name">Parafia św. Ojca Pio · Partynice</div>
             <div class="parish-block__addr">ul. Ołtaszyńska 114</div>
           </div>
-          <div class="class-row"><span class="class-row__day">CZW</span><span class="class-row__name">Użytkowy</span><span class="badge">P0</span><span class="class-row__time">19:15</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">CZW</span><span class="class-row__name">Taniec użytkowy</span><span class="badge">P0</span><span class="class-row__time">19:15</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
         </div>
 
         <!-- 14. św. Teresy (Osobowice) -->
@@ -656,7 +656,7 @@ export const htmlContent = `
             <div class="parish-block__name">Parafia św. Teresy od Dzieciątka Jezus · Osobowice</div>
             <div class="parish-block__addr">ul. Osobowicka 129</div>
           </div>
-          <div class="class-row"><span class="class-row__day">PN</span><span class="class-row__name">Użytkowy</span><span class="badge">P0</span><span class="class-row__time">18:30</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
+          <div class="class-row"><span class="class-row__day">PN</span><span class="class-row__name">Taniec użytkowy</span><span class="badge">P0</span><span class="class-row__time">18:30</span><span class="status-pill nowa">NOWA GRUPA</span><a href="#" onclick="showPage('grafik')" style="font-size:12px; color:var(--orange); font-weight:600; white-space:nowrap; margin-left:auto;">Zapisz się →</a></div>
         </div>
 
         <div class="divider" style="margin:48px 0"></div>
