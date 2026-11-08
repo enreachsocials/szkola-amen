@@ -1669,26 +1669,59 @@ export const htmlContent = `
     <div class="container">
 
       <span class="label">Terminarz</span>
-      <h2 class="section-title" style="margin-bottom:24px">Sezon 2025/2026</h2>
+      <h2 class="section-title" style="margin-bottom:24px">Sezon 2026/2027</h2>
       <div style="display:flex; flex-direction:column; gap:10px; margin-bottom:48px;">
-        <div style="display:flex; align-items:center; gap:16px; padding:14px 20px; background:var(--grey); border-radius:var(--r); opacity:.5;">
-          <div style="font-size:20px;">📅</div><div><strong>27.09.2025</strong> — odbyła się</div>
+
+        <!-- 1 — odbyła się -->
+        <div style="display:flex; align-items:center; gap:16px; padding:16px 20px; background:var(--grey); border-radius:var(--r); opacity:.5;">
+          <div style="font-size:18px;">✅</div>
+          <div style="flex:1;"><strong>26.09.2026</strong> — Otwarcie sezonu</div>
+          <span style="font-size:11px; font-weight:700; padding:3px 10px; border-radius:20px; background:rgba(255,255,255,.08); color:var(--muted); white-space:nowrap;">ODBYŁA SIĘ</span>
         </div>
-        <div style="display:flex; align-items:center; gap:16px; padding:14px 20px; background:var(--grey); border-radius:var(--r); opacity:.5;">
-          <div style="font-size:20px;">📅</div><div><strong>29.11.2025</strong> — odbyła się</div>
+
+        <!-- 2 — zapisy trwają -->
+        <div style="display:flex; align-items:center; gap:16px; padding:16px 20px; background:var(--grey); border-radius:var(--r); border:1px solid rgba(249,115,22,.35);">
+          <div style="font-size:18px;">🎉</div>
+          <div style="flex:1;"><strong>28.11.2026</strong> — Impreza Andrzejkowa<br><span style="font-size:13px; color:var(--muted);">godz. 20:00–02:00 · Sala Oratorium, ul. Młodych Techników 17 · limit 200 osób</span></div>
+          <span style="font-size:11px; font-weight:700; padding:3px 10px; border-radius:20px; background:rgba(249,115,22,.15); color:var(--orange); white-space:nowrap;">ZAPISY TRWAJĄ</span>
         </div>
-        <div style="display:flex; align-items:center; gap:16px; padding:14px 20px; background:var(--grey); border-radius:var(--r); opacity:.5;">
-          <div style="font-size:20px;">📅</div><div><strong>Sylwester</strong> — odbyła się</div>
+        <div style="padding:16px 20px; background:rgba(249,115,22,.06); border-radius:var(--r); margin-top:-6px; display:flex; gap:24px; flex-wrap:wrap; align-items:center;">
+          <div style="font-size:13px; color:var(--muted);">do 11.10 — <strong style="color:var(--white);">50 zł</strong> + Wspólny Stół</div>
+          <div style="font-size:13px; color:var(--muted);">12.10–08.11 — <strong style="color:var(--white);">65 zł</strong> + Wspólny Stół</div>
+          <div style="font-size:13px; color:var(--muted);">od 09.11 — <strong style="color:var(--white);">80 zł</strong> + Wspólny Stół</div>
+          <a class="btn btn-primary" href="#" onclick="showPage('kontakt')" style="margin-left:auto; font-size:13px; padding:8px 18px;">Zapisz się →</a>
         </div>
-        <div style="display:flex; align-items:center; gap:16px; padding:14px 20px; background:var(--grey); border-radius:var(--r); opacity:.5;">
-          <div style="font-size:20px;">📅</div><div><strong>14.02.2026</strong> — odbyła się</div>
+
+        <!-- 3 — Sylwester — zapisy trwają -->
+        <div style="display:flex; align-items:center; gap:16px; padding:16px 20px; background:var(--grey); border-radius:var(--r); border:1px solid rgba(249,115,22,.35); margin-top:4px;">
+          <div style="font-size:18px;">🎆</div>
+          <div style="flex:1;"><strong>31.12.2026</strong> — Sylwester z Amen!<br><span style="font-size:13px; color:var(--muted);">godz. 20:00–04:00 · Dom Parafialny św. Antoniego, al. Kasprowicza 26 · limit 220 osób</span></div>
+          <span style="font-size:11px; font-weight:700; padding:3px 10px; border-radius:20px; background:rgba(249,115,22,.15); color:var(--orange); white-space:nowrap;">ZAPISY TRWAJĄ</span>
         </div>
-        <div style="display:flex; align-items:center; gap:16px; padding:14px 20px; background:var(--grey); border-radius:var(--r); opacity:.5;">
-          <div style="font-size:20px;">📅</div><div><strong>11.04.2026</strong> — odbyła się</div>
+        <div style="padding:16px 20px; background:rgba(249,115,22,.06); border-radius:var(--r); margin-top:-6px; display:flex; gap:24px; flex-wrap:wrap; align-items:center;">
+          <div style="font-size:13px; color:var(--muted);">do 30.11 — <strong style="color:var(--white);">200 zł</strong> / 150 zł + Wspólny Stół</div>
+          <div style="font-size:13px; color:var(--muted);">01–15.12 — <strong style="color:var(--white);">230 zł</strong> / 180 zł + Wspólny Stół</div>
+          <div style="font-size:13px; color:var(--muted);">od 16.12 — <strong style="color:var(--white);">250 zł</strong> / 200 zł + Wspólny Stół</div>
+          <a class="btn btn-primary" href="#" onclick="showPage('sylwester')" style="margin-left:auto; font-size:13px; padding:8px 18px;">Szczegóły →</a>
         </div>
-        <div style="display:flex; align-items:center; gap:16px; padding:14px 20px; background:var(--grey); border-radius:var(--r); opacity:.5;">
-          <div style="font-size:20px;">📅</div><div><strong>13.06.2026</strong> — odwołana</div>
+
+        <!-- 4–6 — wkrótce -->
+        <div style="display:flex; align-items:center; gap:16px; padding:16px 20px; background:var(--grey); border-radius:var(--r); opacity:.6; margin-top:4px;">
+          <div style="font-size:18px;">💝</div>
+          <div style="flex:1;"><strong>06.02.2027</strong> — Impreza Walentynkowa</div>
+          <span style="font-size:11px; font-weight:700; padding:3px 10px; border-radius:20px; background:rgba(255,255,255,.08); color:var(--muted); white-space:nowrap;">ZAPISY WKRÓTCE</span>
         </div>
+        <div style="display:flex; align-items:center; gap:16px; padding:16px 20px; background:var(--grey); border-radius:var(--r); opacity:.6;">
+          <div style="font-size:18px;">🌸</div>
+          <div style="flex:1;"><strong>17.04.2027</strong> — Impreza z Amen!</div>
+          <span style="font-size:11px; font-weight:700; padding:3px 10px; border-radius:20px; background:rgba(255,255,255,.08); color:var(--muted); white-space:nowrap;">ZAPISY WKRÓTCE</span>
+        </div>
+        <div style="display:flex; align-items:center; gap:16px; padding:16px 20px; background:var(--grey); border-radius:var(--r); opacity:.6;">
+          <div style="font-size:18px;">☀️</div>
+          <div style="flex:1;"><strong>12.06.2027</strong> — Impreza z Amen!</div>
+          <span style="font-size:11px; font-weight:700; padding:3px 10px; border-radius:20px; background:rgba(255,255,255,.08); color:var(--muted); white-space:nowrap;">ZAPISY WKRÓTCE</span>
+        </div>
+
       </div>
 
       <div class="divider" style="margin-bottom:48px;"></div>
