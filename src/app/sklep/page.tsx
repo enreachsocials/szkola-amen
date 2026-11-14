@@ -4,6 +4,15 @@ import { useState } from 'react'
 import { KARNETY, VOUCHERY, Product } from '@/lib/products'
 import styles from './sklep.module.css'
 
+const COURSE_GROUPS: { label: string; emoji: string; prefix: string }[] = [
+  { label: 'Taniec użytkowy', emoji: '💃', prefix: 'taniec-uzytkowy' },
+  { label: 'Bachata', emoji: '🌹', prefix: 'bachata' },
+  { label: 'Latino Solo', emoji: '🎶', prefix: 'latino-solo' },
+  { label: 'Salsa Rueda', emoji: '🕺', prefix: 'salsa-rueda' },
+  { label: 'Walc', emoji: '🎩', prefix: 'walc' },
+  { label: 'Step Dance', emoji: '👟', prefix: 'step-dance' },
+]
+
 export default function SklepPage() {
   const [tab, setTab] = useState<'karnety' | 'vouchery'>('karnety')
   const [selected, setSelected] = useState<Product | null>(null)
@@ -37,10 +46,24 @@ export default function SklepPage() {
           </div>
 
           {tab === 'karnety' && (
-            <div className={styles.grid}>
-              {KARNETY.map(p => (
-                <ProductCard key={p.id} product={p} onBuy={() => setSelected(p)} />
-              ))}
+            <div className={styles.groups}>
+              {COURSE_GROUPS.map(group => {
+                const products = KARNETY.filter(p => p.id.startsWith(group.prefix))
+                if (products.length === 0) return null
+                return (
+                  <div key={group.prefix} className={styles.courseGroup}>
+                    <h3 className={styles.groupTitle}>
+                      <span className={styles.groupEmoji}>{group.emoji}</span>
+                      {group.label}
+                    </h3>
+                    <div className={styles.grid}>
+                      {products.map(p => (
+                        <ProductCard key={p.id} product={p} onBuy={() => setSelected(p)} />
+                      ))}
+                    </div>
+                  </div>
+                )
+              })}
             </div>
           )}
 
