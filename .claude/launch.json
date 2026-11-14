@@ -3,8 +3,8 @@
   "configurations": [
     {
       "name": "amen-preview",
-      "runtimeExecutable": "npx",
-      "runtimeArgs": ["serve", "-l", "3456", "."],
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--", "-p", "3456"],
       "port": 3456
     }
   ]
