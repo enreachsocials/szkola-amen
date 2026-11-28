@@ -70,27 +70,110 @@
   color: #fff;
 }
 
-.groups {
+/* Accordion */
+.accordion {
   display: flex;
   flex-direction: column;
-  gap: 40px;
+  gap: 8px;
   margin-bottom: 40px;
 }
 
-.courseGroup {}
-
-.groupTitle {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 18px;
-  font-weight: 700;
-  margin: 0 0 16px;
-  color: #f5f0eb;
+.accItem {
+  background: #1a1a1a;
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: border-color .15s;
 }
 
-.groupEmoji {
-  font-size: 20px;
+.accOpen {
+  border-color: rgba(249,115,22,.3);
+}
+
+.accHeader {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 20px;
+  background: transparent;
+  border: none;
+  color: #f5f0eb;
+  cursor: pointer;
+  text-align: left;
+  transition: background .15s;
+}
+
+.accHeader:hover { background: rgba(255,255,255,.03); }
+
+.accEmoji { font-size: 20px; flex-shrink: 0; }
+
+.accLabel {
+  font-size: 16px;
+  font-weight: 700;
+  flex: 1;
+}
+
+.accCount {
+  font-size: 12px;
+  color: #a08060;
+  background: rgba(255,255,255,.06);
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.accChevron {
+  font-size: 11px;
+  color: #a08060;
+  margin-left: 4px;
+}
+
+.accBody {
+  border-top: 1px solid rgba(255,255,255,.06);
+  padding: 8px 0;
+}
+
+/* Level row inside accordion */
+.levelRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 20px;
+  border-bottom: 1px solid rgba(255,255,255,.04);
+  transition: background .12s;
+}
+
+.levelRow:last-child { border-bottom: none; }
+.levelRow:hover { background: rgba(255,255,255,.025); }
+
+.levelInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.levelName {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.levelDesc {
+  font-size: 12px;
+  color: #a08060;
+  line-height: 1.45;
+}
+
+.levelDuration {
+  font-size: 12px;
+  color: #a08060;
+  white-space: nowrap;
+}
+
+.levelPrice {
+  font-size: 18px;
+  font-weight: 800;
+  white-space: nowrap;
 }
 
 .grid {

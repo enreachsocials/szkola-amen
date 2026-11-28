@@ -9,13 +9,14 @@ const COURSE_GROUPS: { label: string; emoji: string; prefix: string }[] = [
   { label: 'Bachata', emoji: '🌹', prefix: 'bachata' },
   { label: 'Latino Solo', emoji: '🎶', prefix: 'latino-solo' },
   { label: 'Salsa Rueda', emoji: '🕺', prefix: 'salsa-rueda' },
-  { label: 'Walc', emoji: '🎩', prefix: 'walc' },
+  { label: 'Walc angielski i wiedeński', emoji: '🎩', prefix: 'walc' },
   { label: 'Step Dance', emoji: '👟', prefix: 'step-dance' },
 ]
 
 export default function SklepPage() {
   const [tab, setTab] = useState<'karnety' | 'vouchery'>('karnety')
   const [selected, setSelected] = useState<Product | null>(null)
+  const [openGroup, setOpenGroup] = useState<string | null>('taniec-uzytkowy')
 
   return (
     <div className={styles.page}>
@@ -46,21 +47,29 @@ export default function SklepPage() {
           </div>
 
           {tab === 'karnety' && (
-            <div className={styles.groups}>
+            <div className={styles.accordion}>
               {COURSE_GROUPS.map(group => {
                 const products = KARNETY.filter(p => p.id.startsWith(group.prefix))
                 if (products.length === 0) return null
+                const isOpen = openGroup === group.prefix
                 return (
-                  <div key={group.prefix} className={styles.courseGroup}>
-                    <h3 className={styles.groupTitle}>
-                      <span className={styles.groupEmoji}>{group.emoji}</span>
-                      {group.label}
-                    </h3>
-                    <div className={styles.grid}>
-                      {products.map(p => (
-                        <ProductCard key={p.id} product={p} onBuy={() => setSelected(p)} />
-                      ))}
-                    </div>
+                  <div key={group.prefix} className={`${styles.accItem} ${isOpen ? styles.accOpen : ''}`}>
+                    <button
+                      className={styles.accHeader}
+                      onClick={() => setOpenGroup(isOpen ? null : group.prefix)}
+                    >
+                      <span className={styles.accEmoji}>{group.emoji}</span>
+                      <span className={styles.accLabel}>{group.label}</span>
+                      <span className={styles.accCount}>{products.length} {products.length === 1 ? 'poziom' : 'poziomy'}</span>
+                      <span className={styles.accChevron}>{isOpen ? '▲' : '▼'}</span>
+                    </button>
+                    {isOpen && (
+                      <div className={styles.accBody}>
+                        {products.map(p => (
+                          <LevelRow key={p.id} product={p} onBuy={() => setSelected(p)} />
+                        ))}
+                      </div>
+                    )}
                   </div>
                 )
               })}
@@ -86,6 +95,21 @@ export default function SklepPage() {
       {selected && (
         <CheckoutModal product={selected} onClose={() => setSelected(null)} />
       )}
+    </div>
+  )
+}
+
+function LevelRow({ product, onBuy }: { product: Product; onBuy: () => void }) {
+  return (
+    <div className={styles.levelRow}>
+      <span className={`${styles.badge} ${styles[product.badgeColor]}`}>{product.badge}</span>
+      <div className={styles.levelInfo}>
+        <span className={styles.levelName}>{product.name}</span>
+        <span className={styles.levelDesc}>{product.description}</span>
+      </div>
+      <span className={styles.levelDuration}>{product.duration}</span>
+      <span className={styles.levelPrice}>{product.price} zł<span className={styles.priceSub}>/mies.</span></span>
+      <button className={styles.btnBuy} onClick={onBuy}>Kup →</button>
     </div>
   )
 }
